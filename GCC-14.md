@@ -17,7 +17,7 @@ cd zstd
 
 
 # Build and install zstd
-make -j$(nproc)
+make -j2
 make PREFIX=$HOME/apps/zstd install
 
 export ZSTD_HOME=$HOME/path/to/zstd
