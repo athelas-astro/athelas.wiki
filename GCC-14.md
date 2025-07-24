@@ -5,6 +5,7 @@
   - GCC 13 or higher (to bootstrap the new GCC)
    - zstd (for compression support during LTO; can be loaded or installed)
      - This is technically optional
+   - libunwind might be required if not loaded by default
 
 ## zstd
 This should be available on your system already, or through your package manager, or available as a module.
