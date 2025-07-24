@@ -1,4 +1,4 @@
-`athelas` using some C++23 features that are only available after GCC 14.0.0. While this is simple on most Linux systems, HPC clusters tend to be slow to update, so it is possible that installing a modern GCC will be required. Fortunately that is a simple process.
+`athelas` using some C++23 features that are only available after GCC 14.0.0. While this is simple on most Linux systems, HPC clusters tend to be slow to update, so it is possible that installing a modern GCC will be required. Fortunately that is a simple process, although perhaps a long one (for the computer).
 
 # 0. Prerequisites
 - Dependencies: The following dependencies should be available:
